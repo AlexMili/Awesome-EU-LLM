@@ -46,6 +46,7 @@ Switzerland and the UK are not in the EU. Swiss providers are shown with `CH` an
 | [Inceptron](https://www.inceptron.io/) | 🇸🇪 SE | ⚪ UNK | Mixed | Not verified | Relies on unnamed third-party clouds. |
 | [Arkane Cloud](https://arkanecloud.com/) | 🇫🇷 FR | ⚪ UNK | Yes (claimed) | Not verified | No legal pages or sub-processor list found. |
 | [Mistral AI](https://mistral.ai/) | 🇫🇷 FR | 🟡 C-EU | Partly | [Verified](https://trust.mistral.ai/subprocessors) | US companies in the inference and cloud path (CoreWeave, Microsoft, Google). A US API endpoint exists. |
+| [GreenPT](https://www.greenpt.com/) | 🇳🇱 NL | 🟡 C-EU | Rented | [Verified](https://docs.greenpt.ai/privacy/processor) | [Inference runs in the EU by default](https://docs.greenpt.ai/regions). Neuralwatt Inc. (US) processes prompts and outputs only for requests sent to the separate US endpoint. |
 | [Infercom](https://infercom.ai/) | 🇱🇺 LU | 🟡 C-EU | Colocation | [Verified](https://infercom.ai/trust/) + [DPA](https://infercom.ai/dpa/) | Hardware operated with SambaNova (US), which has operational access. |
 | [Nebius AI Studio](https://nebius.com/) | 🇳🇱 NL | 🟡 C-EU | Yes | [Verified](https://docs.nebius.com/legal/sub-processors) | US and Israeli group entities in the sub-processor list. Serverless endpoints now "Global". |
 | [TensorX](https://tensorx.ai/) | 🇮🇪 IE / 🇬🇧 UK | 🟡 C-EU | Rented | [Verified](https://tensorx.ai/sub-processors/) | US sub-processors (AWS, Cloudflare, Google). UK or IE entity, unclear. |
@@ -84,7 +85,7 @@ Included only for contrast: US companies whose default API processes data in the
 Candidates not yet researched. PRs welcome.
 
 - [STACKIT](https://stackit.com/) (DE), [Telekom / T-Systems AI Foundation Services](https://www.telekom.com/) (DE), [Aleph Alpha](https://aleph-alpha.com/) (DE)
-- Listed as upstreams by EUrouter and Melious: GreenPT (NL), Lyceum Technology (DE), Nebul (NL), Regolo.ai / Seeweb (IT), DataCrunch / Verda (FI), weber.cloud (DE)
+- Listed as upstreams by EUrouter and Melious: Lyceum Technology (DE), Nebul (NL), Regolo.ai / Seeweb (IT), DataCrunch / Verda (FI), weber.cloud (DE)
 - [Exoscale](https://www.exoscale.com/) (CH/AT), [Outscale](https://outscale.com/) (FR)
 
 ## Contributing
